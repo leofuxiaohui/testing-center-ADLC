@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(du:*)",
+      "Bash(wc:*)",
+      "Bash(ls:*)",
+      "Bash(grep:*)",
+      "Bash(iconv:*)",
+      "Bash(python3:*)",
+      "Bash(sf org:*)",
+      "Bash(sf data:*)",
+      "Bash(where sf:*)",
+      "Bash(\"C:\\\\Program Files\\\\sf\\\\bin\\\\sf.cmd\" data:*)",
+      "Bash(cmd.exe:*)",
+      "Bash(\"/c/Program Files/sf/bin/sf\" data:*)",
+      "Bash(node:*)",
+      "Bash(\"/c/Program Files/sf/client/bin/node.exe\":*)",
+      "Bash(python:*)",
+      "mcp__salesforce__get_username"
+    ]
+  }
+}

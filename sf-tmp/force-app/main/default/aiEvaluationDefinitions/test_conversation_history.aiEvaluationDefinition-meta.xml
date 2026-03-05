@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AiEvaluationDefinition xmlns="http://soap.sforce.com/2006/04/metadata">
+    <name>test-conversation-history</name>
+    <subjectName>Agentforce_Service_Agent_FAQ</subjectName>
+    <subjectType>AGENT</subjectType>
+    <subjectVersion>v1</subjectVersion>
+</AiEvaluationDefinition>

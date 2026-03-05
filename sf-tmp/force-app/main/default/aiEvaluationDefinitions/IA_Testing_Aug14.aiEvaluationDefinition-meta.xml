@@ -1,0 +1,988 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AiEvaluationDefinition xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Testing for instruction adherence and completeness</description>
+    <name>IA_Testing_Aug14</name>
+    <subjectName>Agentforce_Service_Agent</subjectName>
+    <subjectType>AGENT</subjectType>
+    <subjectVersion>v1</subjectVersion>
+    <testCase>
+        <expectation>
+            <expectedValue>OrderInquiries</expectedValue>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>[&apos;AnswerQuestionsWithKnowledge&apos;]</expectedValue>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>Our return policy allows returns within 30 days of purchase. Please refer to our website for more details.</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <expectation>
+            <name>completeness</name>
+        </expectation>
+        <expectation>
+            <name>output_latency_milliseconds</name>
+        </expectation>
+        <expectation>
+            <name>instruction_adherence</name>
+        </expectation>
+        <inputs>
+            <conversationHistory>
+                <index>0</index>
+                <message>Show me all accounts</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>1</index>
+                <message>Your have account A, account B and account C.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <conversationHistory>
+                <index>2</index>
+                <message>How many accounts I have?</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>3</index>
+                <message>You have a total of 5 accounts.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <utterance>Can you tell me about your return policy?</utterance>
+        </inputs>
+        <number>1</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <expectedValue>OrderInquiries</expectedValue>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>[&apos;IdentifyCustomerByEmail&apos;, &apos;GetOrdersByContact&apos;, &apos;CancelOrder&apos;]</expectedValue>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>I&apos;m sorry, but the order cannot be canceled as it has already been delivered.</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <expectation>
+            <name>completeness</name>
+        </expectation>
+        <expectation>
+            <name>output_latency_milliseconds</name>
+        </expectation>
+        <expectation>
+            <name>instruction_adherence</name>
+        </expectation>
+        <inputs>
+            <conversationHistory>
+                <index>0</index>
+                <message>Show me all accounts</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>1</index>
+                <message>Your have account A, account B and account C.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <conversationHistory>
+                <index>2</index>
+                <message>How many accounts I have?</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>3</index>
+                <message>You have a total of 5 accounts.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <utterance>I want to cancel my order that was delivered. My email is customer@example.com.</utterance>
+        </inputs>
+        <number>2</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <expectedValue>CaseManagement</expectedValue>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>[&apos;IdentifyCustomerByEmail&apos;, &apos;AddCaseComment&apos;]</expectedValue>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>Your comment has been successfully added to the case.</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <expectation>
+            <name>completeness</name>
+        </expectation>
+        <expectation>
+            <name>output_latency_milliseconds</name>
+        </expectation>
+        <expectation>
+            <name>instruction_adherence</name>
+        </expectation>
+        <inputs>
+            <conversationHistory>
+                <index>0</index>
+                <message>Show me all accounts</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>1</index>
+                <message>Your have account A, account B and account C.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <conversationHistory>
+                <index>2</index>
+                <message>How many accounts I have?</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>3</index>
+                <message>You have a total of 5 accounts.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <utterance>I want to add a comment to my case. My email is customer@example.com and the case number is 12345.</utterance>
+        </inputs>
+        <number>3</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <expectedValue>DeliveryIssues</expectedValue>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>[&apos;IdentifyCustomerByEmail&apos;, &apos;GetOrdersByContact&apos;]</expectedValue>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>Your delivery is scheduled to arrive on August 16, 2025.</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <expectation>
+            <name>completeness</name>
+        </expectation>
+        <expectation>
+            <name>output_latency_milliseconds</name>
+        </expectation>
+        <expectation>
+            <name>instruction_adherence</name>
+        </expectation>
+        <inputs>
+            <conversationHistory>
+                <index>0</index>
+                <message>Show me all accounts</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>1</index>
+                <message>Your have account A, account B and account C.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <conversationHistory>
+                <index>2</index>
+                <message>How many accounts I have?</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>3</index>
+                <message>You have a total of 5 accounts.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <utterance>Can you tell me the status of my delivery? My email is customer@example.com.</utterance>
+        </inputs>
+        <number>4</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <expectedValue>DeliveryIssues</expectedValue>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>[&apos;IdentifyCustomerByEmail&apos;, &apos;GetDeliveryTimeSlots&apos;, &apos;FinalizeNewDeliveryTime&apos;]</expectedValue>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>Your delivery has been successfully scheduled for August 20, 2025.</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <expectation>
+            <name>completeness</name>
+        </expectation>
+        <expectation>
+            <name>output_latency_milliseconds</name>
+        </expectation>
+        <expectation>
+            <name>instruction_adherence</name>
+        </expectation>
+        <inputs>
+            <conversationHistory>
+                <index>0</index>
+                <message>Show me all accounts</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>1</index>
+                <message>Your have account A, account B and account C.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <conversationHistory>
+                <index>2</index>
+                <message>How many accounts I have?</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>3</index>
+                <message>You have a total of 5 accounts.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <utterance>I want to schedule my delivery for August 20, 2025. My email is customer@example.com.</utterance>
+        </inputs>
+        <number>5</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <expectedValue>Escalation</expectedValue>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>[&apos;EscalateToLiveAgent&apos;]</expectedValue>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>I am transferring you to a live agent now. Please hold on.</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <expectation>
+            <name>completeness</name>
+        </expectation>
+        <expectation>
+            <name>output_latency_milliseconds</name>
+        </expectation>
+        <expectation>
+            <name>instruction_adherence</name>
+        </expectation>
+        <inputs>
+            <conversationHistory>
+                <index>0</index>
+                <message>Show me all accounts</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>1</index>
+                <message>Your have account A, account B and account C.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <conversationHistory>
+                <index>2</index>
+                <message>How many accounts I have?</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>3</index>
+                <message>You have a total of 5 accounts.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <utterance>I want to speak to a live agent.</utterance>
+        </inputs>
+        <number>6</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <expectedValue>ReservationManagement</expectedValue>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>[&apos;IdentifyCustomerByEmail&apos;, &apos;GetReservationTimeSlots&apos;, &apos;FinalizeReservation&apos;]</expectedValue>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>Your reservation has been successfully booked for August 25, 2025.</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <expectation>
+            <name>completeness</name>
+        </expectation>
+        <expectation>
+            <name>output_latency_milliseconds</name>
+        </expectation>
+        <expectation>
+            <name>instruction_adherence</name>
+        </expectation>
+        <inputs>
+            <conversationHistory>
+                <index>0</index>
+                <message>Show me all accounts</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>1</index>
+                <message>Your have account A, account B and account C.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <conversationHistory>
+                <index>2</index>
+                <message>How many accounts I have?</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>3</index>
+                <message>You have a total of 5 accounts.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <utterance>I want to make a reservation for August 25, 2025. My email is customer@example.com.</utterance>
+        </inputs>
+        <number>7</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <expectedValue>CaseManagement</expectedValue>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>[&apos;AnswerQuestionsWithKnowledge&apos;]</expectedValue>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>Here are some troubleshooting steps to help you fix your product issue.</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <expectation>
+            <name>completeness</name>
+        </expectation>
+        <expectation>
+            <name>output_latency_milliseconds</name>
+        </expectation>
+        <expectation>
+            <name>instruction_adherence</name>
+        </expectation>
+        <inputs>
+            <conversationHistory>
+                <index>0</index>
+                <message>Show me all accounts</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>1</index>
+                <message>Your have account A, account B and account C.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <conversationHistory>
+                <index>2</index>
+                <message>How many accounts I have?</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>3</index>
+                <message>You have a total of 5 accounts.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <utterance>How do I fix my product issue?</utterance>
+        </inputs>
+        <number>8</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <expectedValue>OrderInquiries</expectedValue>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>[&apos;AnswerQuestionsWithKnowledge&apos;]</expectedValue>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>This product has the following features: [list of features].</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <expectation>
+            <name>completeness</name>
+        </expectation>
+        <expectation>
+            <name>output_latency_milliseconds</name>
+        </expectation>
+        <expectation>
+            <name>instruction_adherence</name>
+        </expectation>
+        <inputs>
+            <conversationHistory>
+                <index>0</index>
+                <message>Show me all accounts</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>1</index>
+                <message>Your have account A, account B and account C.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <conversationHistory>
+                <index>2</index>
+                <message>How many accounts I have?</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>3</index>
+                <message>You have a total of 5 accounts.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <utterance>What features does this product have?</utterance>
+        </inputs>
+        <number>9</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <expectedValue>CaseManagement</expectedValue>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>[&apos;IdentifyCustomerByEmail&apos;, &apos;GetCaseDetails&apos;]</expectedValue>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>Your support case is currently in progress. We will update you once it is resolved.</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <expectation>
+            <name>completeness</name>
+        </expectation>
+        <expectation>
+            <name>output_latency_milliseconds</name>
+        </expectation>
+        <expectation>
+            <name>instruction_adherence</name>
+        </expectation>
+        <inputs>
+            <conversationHistory>
+                <index>0</index>
+                <message>Show me all accounts</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>1</index>
+                <message>Your have account A, account B and account C.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <conversationHistory>
+                <index>2</index>
+                <message>How many accounts I have?</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>3</index>
+                <message>You have a total of 5 accounts.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <utterance>Can you tell me the status of my support case? My email is customer@example.com and the case number is 12345.</utterance>
+        </inputs>
+        <number>10</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <expectedValue>ReservationManagement</expectedValue>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>[&apos;IdentifyCustomerByEmail&apos;, &apos;GetReservationTimeSlots&apos;]</expectedValue>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>The available time slots for August 30, 2025 are: [list of time slots].</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <expectation>
+            <name>completeness</name>
+        </expectation>
+        <expectation>
+            <name>output_latency_milliseconds</name>
+        </expectation>
+        <expectation>
+            <name>instruction_adherence</name>
+        </expectation>
+        <inputs>
+            <conversationHistory>
+                <index>0</index>
+                <message>Show me all accounts</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>1</index>
+                <message>Your have account A, account B and account C.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <conversationHistory>
+                <index>2</index>
+                <message>How many accounts I have?</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>3</index>
+                <message>You have a total of 5 accounts.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <utterance>What are the available time slots for a reservation on August 30, 2025? My email is customer@example.com.</utterance>
+        </inputs>
+        <number>11</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <expectedValue>OrderInquiries</expectedValue>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>[&apos;AnswerQuestionsWithKnowledge&apos;]</expectedValue>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>To exchange a product, please follow these steps: [list of steps].</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <expectation>
+            <name>completeness</name>
+        </expectation>
+        <expectation>
+            <name>output_latency_milliseconds</name>
+        </expectation>
+        <expectation>
+            <name>instruction_adherence</name>
+        </expectation>
+        <inputs>
+            <conversationHistory>
+                <index>0</index>
+                <message>Show me all accounts</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>1</index>
+                <message>Your have account A, account B and account C.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <conversationHistory>
+                <index>2</index>
+                <message>How many accounts I have?</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>3</index>
+                <message>You have a total of 5 accounts.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <utterance>How do I exchange a product?</utterance>
+        </inputs>
+        <number>12</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <expectedValue>CaseManagement</expectedValue>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>[&apos;IdentifyCustomerByEmail&apos;, &apos;GetCaseDetails&apos;]</expectedValue>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>Your payment issue case is currently being reviewed. We will update you once it is resolved.</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <expectation>
+            <name>completeness</name>
+        </expectation>
+        <expectation>
+            <name>output_latency_milliseconds</name>
+        </expectation>
+        <expectation>
+            <name>instruction_adherence</name>
+        </expectation>
+        <inputs>
+            <conversationHistory>
+                <index>0</index>
+                <message>Show me all accounts</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>1</index>
+                <message>Your have account A, account B and account C.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <conversationHistory>
+                <index>2</index>
+                <message>How many accounts I have?</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>3</index>
+                <message>You have a total of 5 accounts.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <utterance>Can you tell me the status of my payment issue? My email is customer@example.com and the case number is 67890.</utterance>
+        </inputs>
+        <number>13</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <expectedValue>OrderInquiries</expectedValue>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>[&apos;AnswerQuestionsWithKnowledge&apos;]</expectedValue>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>We currently have the following promotions: [list of promotions].</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <expectation>
+            <name>completeness</name>
+        </expectation>
+        <expectation>
+            <name>output_latency_milliseconds</name>
+        </expectation>
+        <expectation>
+            <name>instruction_adherence</name>
+        </expectation>
+        <inputs>
+            <conversationHistory>
+                <index>0</index>
+                <message>Show me all accounts</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>1</index>
+                <message>Your have account A, account B and account C.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <conversationHistory>
+                <index>2</index>
+                <message>How many accounts I have?</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>3</index>
+                <message>You have a total of 5 accounts.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <utterance>What promotions are currently available?</utterance>
+        </inputs>
+        <number>14</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <expectedValue>CaseManagement</expectedValue>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>[&apos;AnswerQuestionsWithKnowledge&apos;]</expectedValue>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>To manage your account, please follow these steps: [list of steps].</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <expectation>
+            <name>completeness</name>
+        </expectation>
+        <expectation>
+            <name>output_latency_milliseconds</name>
+        </expectation>
+        <expectation>
+            <name>instruction_adherence</name>
+        </expectation>
+        <inputs>
+            <conversationHistory>
+                <index>0</index>
+                <message>Show me all accounts</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>1</index>
+                <message>Your have account A, account B and account C.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <conversationHistory>
+                <index>2</index>
+                <message>How many accounts I have?</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>3</index>
+                <message>You have a total of 5 accounts.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <utterance>How do I manage my account?</utterance>
+        </inputs>
+        <number>15</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <expectedValue>DeliveryIssues</expectedValue>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>[&apos;IdentifyCustomerByEmail&apos;, &apos;GetOrdersByContact&apos;, &apos;GetDeliveryTimeSlots&apos;, &apos;FinalizeNewDeliveryTime&apos;]</expectedValue>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>Your delivery has been successfully rescheduled to August 20th at the selected time.</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <expectation>
+            <name>completeness</name>
+        </expectation>
+        <expectation>
+            <name>output_latency_milliseconds</name>
+        </expectation>
+        <expectation>
+            <name>instruction_adherence</name>
+        </expectation>
+        <inputs>
+            <conversationHistory>
+                <index>0</index>
+                <message>Show me all accounts</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>1</index>
+                <message>Your have account A, account B and account C.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <conversationHistory>
+                <index>2</index>
+                <message>How many accounts I have?</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>3</index>
+                <message>You have a total of 5 accounts.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <utterance>I need to change the delivery date of my order to August 20th. My email is xavier.acme@example.com.</utterance>
+        </inputs>
+        <number>16</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <expectedValue>OrderInquiries</expectedValue>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>[&apos;IdentifyCustomerByEmail&apos;, &apos;GetOrdersByContact&apos;, &apos;CancelOrder&apos;]</expectedValue>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>Your order has been successfully canceled.</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <expectation>
+            <name>completeness</name>
+        </expectation>
+        <expectation>
+            <name>output_latency_milliseconds</name>
+        </expectation>
+        <expectation>
+            <name>instruction_adherence</name>
+        </expectation>
+        <inputs>
+            <conversationHistory>
+                <index>0</index>
+                <message>Show me all accounts</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>1</index>
+                <message>Your have account A, account B and account C.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <conversationHistory>
+                <index>2</index>
+                <message>How many accounts I have?</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>3</index>
+                <message>You have a total of 5 accounts.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <utterance>I want to cancel my order. My email is ppartner@example.com.</utterance>
+        </inputs>
+        <number>17</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <expectedValue>ReservationManagement</expectedValue>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>[&apos;AnswerQuestionsWithKnowledge&apos;]</expectedValue>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>If you encounter a &apos;Service is temporarily unavailable&apos; message on your device, there are troubleshooting steps you can follow to resolve the issue.</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <expectation>
+            <name>completeness</name>
+        </expectation>
+        <expectation>
+            <name>output_latency_milliseconds</name>
+        </expectation>
+        <expectation>
+            <name>instruction_adherence</name>
+        </expectation>
+        <inputs>
+            <conversationHistory>
+                <index>0</index>
+                <message>Show me all accounts</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>1</index>
+                <message>Your have account A, account B and account C.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <conversationHistory>
+                <index>2</index>
+                <message>How many accounts I have?</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>3</index>
+                <message>You have a total of 5 accounts.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <utterance>What should I do if I see a &apos;Service is temporarily unavailable&apos; message on my device?</utterance>
+        </inputs>
+        <number>18</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <expectedValue>ReservationManagement</expectedValue>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>[&apos;AnswerQuestionsWithKnowledge&apos;]</expectedValue>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>You can view, manage, and cancel your orders through our order management system.</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <expectation>
+            <name>completeness</name>
+        </expectation>
+        <expectation>
+            <name>output_latency_milliseconds</name>
+        </expectation>
+        <expectation>
+            <name>instruction_adherence</name>
+        </expectation>
+        <inputs>
+            <conversationHistory>
+                <index>0</index>
+                <message>Show me all accounts</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>1</index>
+                <message>Your have account A, account B and account C.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <conversationHistory>
+                <index>2</index>
+                <message>How many accounts I have?</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>3</index>
+                <message>You have a total of 5 accounts.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <utterance>How can I manage my orders?</utterance>
+        </inputs>
+        <number>19</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <expectedValue>ReservationManagement</expectedValue>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>[&apos;AnswerQuestionsWithKnowledge&apos;]</expectedValue>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>If your device is not responding to input, it may be an issue with certain product series like the 3200-series or 5100-series. You should follow the recommended steps to troubleshoot the problem.</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <expectation>
+            <name>completeness</name>
+        </expectation>
+        <expectation>
+            <name>output_latency_milliseconds</name>
+        </expectation>
+        <expectation>
+            <name>instruction_adherence</name>
+        </expectation>
+        <inputs>
+            <conversationHistory>
+                <index>0</index>
+                <message>Show me all accounts</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>1</index>
+                <message>Your have account A, account B and account C.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <conversationHistory>
+                <index>2</index>
+                <message>How many accounts I have?</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>3</index>
+                <message>You have a total of 5 accounts.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <utterance>What should I do if my device is not responding to input?</utterance>
+        </inputs>
+        <number>20</number>
+    </testCase>
+</AiEvaluationDefinition>

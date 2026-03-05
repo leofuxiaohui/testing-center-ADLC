@@ -1,0 +1,1187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AiEvaluationDefinition xmlns="http://soap.sforce.com/2006/04/metadata">
+    <name>Service Agent - Wifi TroubIeshooting</name>
+    <subjectName>Agentforce_Service_Agent</subjectName>
+    <subjectType>AGENT</subjectType>
+    <subjectVersion>v1</subjectVersion>
+    <testCase>
+        <expectation>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>The first step is to bypass your router by connecting directly to the internet to see if the issue persists.</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <expectation>
+            <name>completeness</name>
+        </expectation>
+        <expectation>
+            <name>coherence</name>
+        </expectation>
+        <expectation>
+            <name>conciseness</name>
+        </expectation>
+        <expectation>
+            <name>output_latency_milliseconds</name>
+        </expectation>
+        <expectation>
+            <name>instruction_adherence</name>
+        </expectation>
+        <inputs>
+            <contextVariable>
+                <variableName>EndUserId</variableName>
+            </contextVariable>
+            <contextVariable>
+                <variableName>EndUserLanguage</variableName>
+            </contextVariable>
+            <conversationHistory>
+                <index>0</index>
+                <message>Show me all accounts</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>1</index>
+                <message>Your have account A, account B and account C.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <conversationHistory>
+                <index>2</index>
+                <message>How many accounts I have?</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>3</index>
+                <message>You have a total of 5 accounts.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <utterance>What is the first step to try when troubleshooting a &apos;Service is temporarily unavailable&apos; message?</utterance>
+        </inputs>
+        <number>1</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>If bypassing the router does not resolve the issue, you should continue with other troubleshooting steps.</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <expectation>
+            <name>completeness</name>
+        </expectation>
+        <expectation>
+            <name>coherence</name>
+        </expectation>
+        <expectation>
+            <name>conciseness</name>
+        </expectation>
+        <expectation>
+            <name>output_latency_milliseconds</name>
+        </expectation>
+        <expectation>
+            <name>instruction_adherence</name>
+        </expectation>
+        <inputs>
+            <contextVariable>
+                <variableName>EndUserId</variableName>
+            </contextVariable>
+            <contextVariable>
+                <variableName>EndUserLanguage</variableName>
+            </contextVariable>
+            <conversationHistory>
+                <index>0</index>
+                <message>Show me all accounts</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>1</index>
+                <message>Your have account A, account B and account C.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <conversationHistory>
+                <index>2</index>
+                <message>How many accounts I have?</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>3</index>
+                <message>You have a total of 5 accounts.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <utterance>What should you do if bypassing the router does not resolve the &apos;Service is temporarily unavailable&apos; issue?</utterance>
+        </inputs>
+        <number>2</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>Viruses, Trojans, adware, and spyware can interfere with your connection, so it&apos;s important to scan your computer for these threats.</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <expectation>
+            <name>completeness</name>
+        </expectation>
+        <expectation>
+            <name>coherence</name>
+        </expectation>
+        <expectation>
+            <name>conciseness</name>
+        </expectation>
+        <expectation>
+            <name>output_latency_milliseconds</name>
+        </expectation>
+        <expectation>
+            <name>instruction_adherence</name>
+        </expectation>
+        <inputs>
+            <contextVariable>
+                <variableName>EndUserId</variableName>
+            </contextVariable>
+            <contextVariable>
+                <variableName>EndUserLanguage</variableName>
+            </contextVariable>
+            <conversationHistory>
+                <index>0</index>
+                <message>Show me all accounts</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>1</index>
+                <message>Your have account A, account B and account C.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <conversationHistory>
+                <index>2</index>
+                <message>How many accounts I have?</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>3</index>
+                <message>You have a total of 5 accounts.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <utterance>How can viruses and spyware affect your internet connection?</utterance>
+        </inputs>
+        <number>3</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>A firewall might block your device from connecting to the internet, especially if a recent update has been applied.</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <expectation>
+            <name>completeness</name>
+        </expectation>
+        <expectation>
+            <name>coherence</name>
+        </expectation>
+        <expectation>
+            <name>conciseness</name>
+        </expectation>
+        <expectation>
+            <name>output_latency_milliseconds</name>
+        </expectation>
+        <expectation>
+            <name>instruction_adherence</name>
+        </expectation>
+        <inputs>
+            <contextVariable>
+                <variableName>EndUserId</variableName>
+            </contextVariable>
+            <contextVariable>
+                <variableName>EndUserLanguage</variableName>
+            </contextVariable>
+            <conversationHistory>
+                <index>0</index>
+                <message>Show me all accounts</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>1</index>
+                <message>Your have account A, account B and account C.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <conversationHistory>
+                <index>2</index>
+                <message>How many accounts I have?</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>3</index>
+                <message>You have a total of 5 accounts.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <utterance>Why might a firewall cause internet connectivity issues?</utterance>
+        </inputs>
+        <number>4</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>You can refresh your network hardware by unplugging your modem and router, waiting a few seconds, and then plugging them back in.</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <expectation>
+            <name>completeness</name>
+        </expectation>
+        <expectation>
+            <name>coherence</name>
+        </expectation>
+        <expectation>
+            <name>conciseness</name>
+        </expectation>
+        <expectation>
+            <name>output_latency_milliseconds</name>
+        </expectation>
+        <expectation>
+            <name>instruction_adherence</name>
+        </expectation>
+        <inputs>
+            <contextVariable>
+                <variableName>EndUserId</variableName>
+            </contextVariable>
+            <contextVariable>
+                <variableName>EndUserLanguage</variableName>
+            </contextVariable>
+            <conversationHistory>
+                <index>0</index>
+                <message>Show me all accounts</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>1</index>
+                <message>Your have account A, account B and account C.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <conversationHistory>
+                <index>2</index>
+                <message>How many accounts I have?</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>3</index>
+                <message>You have a total of 5 accounts.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <utterance>What is a simple method to refresh your network hardware?</utterance>
+        </inputs>
+        <number>5</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>Consider reconfiguring, disabling, or uninstalling any background applications that might be preventing your device from connecting.</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <expectation>
+            <name>completeness</name>
+        </expectation>
+        <expectation>
+            <name>coherence</name>
+        </expectation>
+        <expectation>
+            <name>conciseness</name>
+        </expectation>
+        <expectation>
+            <name>output_latency_milliseconds</name>
+        </expectation>
+        <expectation>
+            <name>instruction_adherence</name>
+        </expectation>
+        <inputs>
+            <contextVariable>
+                <variableName>EndUserId</variableName>
+            </contextVariable>
+            <contextVariable>
+                <variableName>EndUserLanguage</variableName>
+            </contextVariable>
+            <conversationHistory>
+                <index>0</index>
+                <message>Show me all accounts</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>1</index>
+                <message>Your have account A, account B and account C.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <conversationHistory>
+                <index>2</index>
+                <message>How many accounts I have?</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>3</index>
+                <message>You have a total of 5 accounts.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <utterance>What should you consider doing with background applications when facing connectivity issues?</utterance>
+        </inputs>
+        <number>6</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>Yes, this issue can affect all products that connect to the internet.</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <expectation>
+            <name>completeness</name>
+        </expectation>
+        <expectation>
+            <name>coherence</name>
+        </expectation>
+        <expectation>
+            <name>conciseness</name>
+        </expectation>
+        <expectation>
+            <name>output_latency_milliseconds</name>
+        </expectation>
+        <expectation>
+            <name>instruction_adherence</name>
+        </expectation>
+        <inputs>
+            <contextVariable>
+                <variableName>EndUserId</variableName>
+            </contextVariable>
+            <contextVariable>
+                <variableName>EndUserLanguage</variableName>
+            </contextVariable>
+            <conversationHistory>
+                <index>0</index>
+                <message>Show me all accounts</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>1</index>
+                <message>Your have account A, account B and account C.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <conversationHistory>
+                <index>2</index>
+                <message>How many accounts I have?</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>3</index>
+                <message>You have a total of 5 accounts.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <utterance>Can the &apos;Service is temporarily unavailable&apos; issue affect all internet-connected products?</utterance>
+        </inputs>
+        <number>7</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>You can check if your product is under warranty by following the instructions provided for warranty verification and repair processes.</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <expectation>
+            <name>completeness</name>
+        </expectation>
+        <expectation>
+            <name>coherence</name>
+        </expectation>
+        <expectation>
+            <name>conciseness</name>
+        </expectation>
+        <expectation>
+            <name>output_latency_milliseconds</name>
+        </expectation>
+        <expectation>
+            <name>instruction_adherence</name>
+        </expectation>
+        <inputs>
+            <contextVariable>
+                <variableName>EndUserId</variableName>
+            </contextVariable>
+            <contextVariable>
+                <variableName>EndUserLanguage</variableName>
+            </contextVariable>
+            <conversationHistory>
+                <index>0</index>
+                <message>Show me all accounts</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>1</index>
+                <message>Your have account A, account B and account C.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <conversationHistory>
+                <index>2</index>
+                <message>How many accounts I have?</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>3</index>
+                <message>You have a total of 5 accounts.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <utterance>How can I determine if my product is still under warranty?</utterance>
+        </inputs>
+        <number>8</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>A common reason for this message is that the device is unable to reach the internet, which is necessary for connecting and registering with the service.</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <expectation>
+            <name>completeness</name>
+        </expectation>
+        <expectation>
+            <name>coherence</name>
+        </expectation>
+        <expectation>
+            <name>conciseness</name>
+        </expectation>
+        <expectation>
+            <name>output_latency_milliseconds</name>
+        </expectation>
+        <expectation>
+            <name>instruction_adherence</name>
+        </expectation>
+        <inputs>
+            <contextVariable>
+                <variableName>EndUserId</variableName>
+            </contextVariable>
+            <contextVariable>
+                <variableName>EndUserLanguage</variableName>
+            </contextVariable>
+            <conversationHistory>
+                <index>0</index>
+                <message>Show me all accounts</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>1</index>
+                <message>Your have account A, account B and account C.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <conversationHistory>
+                <index>2</index>
+                <message>How many accounts I have?</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>3</index>
+                <message>You have a total of 5 accounts.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <utterance>What is a common reason for receiving a &apos;Service is temporarily unavailable&apos; message on my device?</utterance>
+        </inputs>
+        <number>9</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>If your device is not responding, try pressing and holding the power button for 5 seconds to restart it. If the issue persists, consider performing a factory reset.</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <expectation>
+            <name>completeness</name>
+        </expectation>
+        <expectation>
+            <name>coherence</name>
+        </expectation>
+        <expectation>
+            <name>conciseness</name>
+        </expectation>
+        <expectation>
+            <name>output_latency_milliseconds</name>
+        </expectation>
+        <expectation>
+            <name>instruction_adherence</name>
+        </expectation>
+        <inputs>
+            <contextVariable>
+                <variableName>EndUserId</variableName>
+            </contextVariable>
+            <contextVariable>
+                <variableName>EndUserLanguage</variableName>
+            </contextVariable>
+            <conversationHistory>
+                <index>0</index>
+                <message>Show me all accounts</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>1</index>
+                <message>Your have account A, account B and account C.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <conversationHistory>
+                <index>2</index>
+                <message>How many accounts I have?</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>3</index>
+                <message>You have a total of 5 accounts.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <utterance>What should I do if my device is not responding to input?</utterance>
+        </inputs>
+        <number>10</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>Reduced battery life can affect all rechargeable devices and may be due to various factors that need to be identified.</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <expectation>
+            <name>completeness</name>
+        </expectation>
+        <expectation>
+            <name>coherence</name>
+        </expectation>
+        <expectation>
+            <name>conciseness</name>
+        </expectation>
+        <expectation>
+            <name>output_latency_milliseconds</name>
+        </expectation>
+        <expectation>
+            <name>instruction_adherence</name>
+        </expectation>
+        <inputs>
+            <contextVariable>
+                <variableName>EndUserId</variableName>
+            </contextVariable>
+            <contextVariable>
+                <variableName>EndUserLanguage</variableName>
+            </contextVariable>
+            <conversationHistory>
+                <index>0</index>
+                <message>Show me all accounts</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>1</index>
+                <message>Your have account A, account B and account C.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <conversationHistory>
+                <index>2</index>
+                <message>How many accounts I have?</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>3</index>
+                <message>You have a total of 5 accounts.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <utterance>What can cause a device to have reduced battery life?</utterance>
+        </inputs>
+        <number>11</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>To post a question, log in to the community, click the &apos;Ask a Question&apos; button, type your question, and if not answered, click &apos;Post Your Question&apos; to submit it.</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <expectation>
+            <name>completeness</name>
+        </expectation>
+        <expectation>
+            <name>coherence</name>
+        </expectation>
+        <expectation>
+            <name>conciseness</name>
+        </expectation>
+        <expectation>
+            <name>output_latency_milliseconds</name>
+        </expectation>
+        <expectation>
+            <name>instruction_adherence</name>
+        </expectation>
+        <inputs>
+            <contextVariable>
+                <variableName>EndUserId</variableName>
+            </contextVariable>
+            <contextVariable>
+                <variableName>EndUserLanguage</variableName>
+            </contextVariable>
+            <conversationHistory>
+                <index>0</index>
+                <message>Show me all accounts</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>1</index>
+                <message>Your have account A, account B and account C.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <conversationHistory>
+                <index>2</index>
+                <message>How many accounts I have?</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>3</index>
+                <message>You have a total of 5 accounts.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <utterance>How can I post a question to the community?</utterance>
+        </inputs>
+        <number>12</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>The company uses SSL technology for secure sessions and encrypts your information in their database to protect your personal data.</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <expectation>
+            <name>completeness</name>
+        </expectation>
+        <expectation>
+            <name>coherence</name>
+        </expectation>
+        <expectation>
+            <name>conciseness</name>
+        </expectation>
+        <expectation>
+            <name>output_latency_milliseconds</name>
+        </expectation>
+        <expectation>
+            <name>instruction_adherence</name>
+        </expectation>
+        <inputs>
+            <contextVariable>
+                <variableName>EndUserId</variableName>
+            </contextVariable>
+            <contextVariable>
+                <variableName>EndUserLanguage</variableName>
+            </contextVariable>
+            <conversationHistory>
+                <index>0</index>
+                <message>Show me all accounts</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>1</index>
+                <message>Your have account A, account B and account C.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <conversationHistory>
+                <index>2</index>
+                <message>How many accounts I have?</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>3</index>
+                <message>You have a total of 5 accounts.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <utterance>How does the company ensure the security of my personal information?</utterance>
+        </inputs>
+        <number>13</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>If your device repeatedly fails to respond, perform a factory reset and if the issue continues, initiate a Return Authorization for a replacement.</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <expectation>
+            <name>completeness</name>
+        </expectation>
+        <expectation>
+            <name>coherence</name>
+        </expectation>
+        <expectation>
+            <name>conciseness</name>
+        </expectation>
+        <expectation>
+            <name>output_latency_milliseconds</name>
+        </expectation>
+        <expectation>
+            <name>instruction_adherence</name>
+        </expectation>
+        <inputs>
+            <contextVariable>
+                <variableName>EndUserId</variableName>
+            </contextVariable>
+            <contextVariable>
+                <variableName>EndUserLanguage</variableName>
+            </contextVariable>
+            <conversationHistory>
+                <index>0</index>
+                <message>Show me all accounts</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>1</index>
+                <message>Your have account A, account B and account C.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <conversationHistory>
+                <index>2</index>
+                <message>How many accounts I have?</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>3</index>
+                <message>You have a total of 5 accounts.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <utterance>What steps can I take if my device repeatedly fails to respond?</utterance>
+        </inputs>
+        <number>14</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>The company respects and takes the protection of customer privacy seriously by safeguarding sensitive personal information.</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <expectation>
+            <name>completeness</name>
+        </expectation>
+        <expectation>
+            <name>coherence</name>
+        </expectation>
+        <expectation>
+            <name>conciseness</name>
+        </expectation>
+        <expectation>
+            <name>output_latency_milliseconds</name>
+        </expectation>
+        <expectation>
+            <name>instruction_adherence</name>
+        </expectation>
+        <inputs>
+            <contextVariable>
+                <variableName>EndUserId</variableName>
+            </contextVariable>
+            <contextVariable>
+                <variableName>EndUserLanguage</variableName>
+            </contextVariable>
+            <conversationHistory>
+                <index>0</index>
+                <message>Show me all accounts</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>1</index>
+                <message>Your have account A, account B and account C.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <conversationHistory>
+                <index>2</index>
+                <message>How many accounts I have?</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>3</index>
+                <message>You have a total of 5 accounts.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <utterance>How does the company ensure the protection of customer privacy?</utterance>
+        </inputs>
+        <number>15</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>If a device is not responding, it may be due to a memory glitch, especially if it hasn&apos;t been restarted in over a month. Restarting the device more frequently can often resolve this issue.</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <expectation>
+            <name>completeness</name>
+        </expectation>
+        <expectation>
+            <name>coherence</name>
+        </expectation>
+        <expectation>
+            <name>conciseness</name>
+        </expectation>
+        <expectation>
+            <name>output_latency_milliseconds</name>
+        </expectation>
+        <expectation>
+            <name>instruction_adherence</name>
+        </expectation>
+        <inputs>
+            <contextVariable>
+                <variableName>EndUserId</variableName>
+            </contextVariable>
+            <contextVariable>
+                <variableName>EndUserLanguage</variableName>
+            </contextVariable>
+            <conversationHistory>
+                <index>0</index>
+                <message>Show me all accounts</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>1</index>
+                <message>Your have account A, account B and account C.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <conversationHistory>
+                <index>2</index>
+                <message>How many accounts I have?</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>3</index>
+                <message>You have a total of 5 accounts.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <utterance>What should a customer do if their device is not responding to input?</utterance>
+        </inputs>
+        <number>16</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>After registering a product, a customer should receive a confirmation email or see a registration confirmation page on the website. This confirmation should be kept as proof of registration.</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <expectation>
+            <name>completeness</name>
+        </expectation>
+        <expectation>
+            <name>coherence</name>
+        </expectation>
+        <expectation>
+            <name>conciseness</name>
+        </expectation>
+        <expectation>
+            <name>output_latency_milliseconds</name>
+        </expectation>
+        <expectation>
+            <name>instruction_adherence</name>
+        </expectation>
+        <inputs>
+            <contextVariable>
+                <variableName>EndUserId</variableName>
+            </contextVariable>
+            <contextVariable>
+                <variableName>EndUserLanguage</variableName>
+            </contextVariable>
+            <conversationHistory>
+                <index>0</index>
+                <message>Show me all accounts</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>1</index>
+                <message>Your have account A, account B and account C.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <conversationHistory>
+                <index>2</index>
+                <message>How many accounts I have?</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>3</index>
+                <message>You have a total of 5 accounts.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <utterance>How can a customer confirm their product registration was successful?</utterance>
+        </inputs>
+        <number>17</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>Certified partners receive premium resources and access within the company.</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <expectation>
+            <name>completeness</name>
+        </expectation>
+        <expectation>
+            <name>coherence</name>
+        </expectation>
+        <expectation>
+            <name>conciseness</name>
+        </expectation>
+        <expectation>
+            <name>output_latency_milliseconds</name>
+        </expectation>
+        <expectation>
+            <name>instruction_adherence</name>
+        </expectation>
+        <inputs>
+            <contextVariable>
+                <variableName>EndUserId</variableName>
+            </contextVariable>
+            <contextVariable>
+                <variableName>EndUserLanguage</variableName>
+            </contextVariable>
+            <conversationHistory>
+                <index>0</index>
+                <message>Show me all accounts</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>1</index>
+                <message>Your have account A, account B and account C.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <conversationHistory>
+                <index>2</index>
+                <message>How many accounts I have?</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>3</index>
+                <message>You have a total of 5 accounts.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <utterance>What benefits do certified partners receive from the company?</utterance>
+        </inputs>
+        <number>18</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>Reduced battery life can occur if customers choose settings that cause the device to consume more power than the original factory defaults.</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <expectation>
+            <name>completeness</name>
+        </expectation>
+        <expectation>
+            <name>coherence</name>
+        </expectation>
+        <expectation>
+            <name>conciseness</name>
+        </expectation>
+        <expectation>
+            <name>output_latency_milliseconds</name>
+        </expectation>
+        <expectation>
+            <name>instruction_adherence</name>
+        </expectation>
+        <inputs>
+            <contextVariable>
+                <variableName>EndUserId</variableName>
+            </contextVariable>
+            <contextVariable>
+                <variableName>EndUserLanguage</variableName>
+            </contextVariable>
+            <conversationHistory>
+                <index>0</index>
+                <message>Show me all accounts</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>1</index>
+                <message>Your have account A, account B and account C.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <conversationHistory>
+                <index>2</index>
+                <message>How many accounts I have?</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>3</index>
+                <message>You have a total of 5 accounts.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <utterance>What might cause a device to have reduced battery life?</utterance>
+        </inputs>
+        <number>19</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>To increase the chances of deal registration approval, include details about the department where it will be installed, platforms being consolidated, and the phases and time frame of the rollout.</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <expectation>
+            <name>completeness</name>
+        </expectation>
+        <expectation>
+            <name>coherence</name>
+        </expectation>
+        <expectation>
+            <name>conciseness</name>
+        </expectation>
+        <expectation>
+            <name>output_latency_milliseconds</name>
+        </expectation>
+        <expectation>
+            <name>instruction_adherence</name>
+        </expectation>
+        <inputs>
+            <contextVariable>
+                <variableName>EndUserId</variableName>
+            </contextVariable>
+            <contextVariable>
+                <variableName>EndUserLanguage</variableName>
+            </contextVariable>
+            <conversationHistory>
+                <index>0</index>
+                <message>Show me all accounts</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>1</index>
+                <message>Your have account A, account B and account C.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <conversationHistory>
+                <index>2</index>
+                <message>How many accounts I have?</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>3</index>
+                <message>You have a total of 5 accounts.</message>
+                <role>agent</role>
+                <topic>SvcCopilotTmpl__ReservationManagement</topic>
+            </conversationHistory>
+            <utterance>What information should be included to increase the chances of deal registration approval?</utterance>
+        </inputs>
+        <number>20</number>
+    </testCase>
+</AiEvaluationDefinition>

@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AiEvaluationDefinition xmlns="http://soap.sforce.com/2006/04/metadata">
+    <name>Conversation history as input - from Agent Builder demo - 1</name>
+    <subjectName>Copilot_for_Salesforce</subjectName>
+    <subjectType>AGENT</subjectType>
+    <subjectVersion>v1</subjectVersion>
+    <testCase>
+        <expectation>
+            <expectedValue>[&apos;QueryRecords&apos;]</expectedValue>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>summary of lead status</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <expectation>
+            <expectedValue>GeneralCRM</expectedValue>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <name>completeness</name>
+        </expectation>
+        <expectation>
+            <name>coherence</name>
+        </expectation>
+        <expectation>
+            <name>conciseness</name>
+        </expectation>
+        <expectation>
+            <name>output_latency_milliseconds</name>
+        </expectation>
+        <inputs>
+            <conversationHistory>
+                <index>0</index>
+                <message>what&apos;s the phone number of Ken Bell</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>1</index>
+                <message>Ken Bell&apos;s phone number is (425) 555-4465</message>
+                <role>agent</role>
+                <topic>EmployeeCopilot__GeneralCRM</topic>
+            </conversationHistory>
+            <conversationHistory>
+                <index>2</index>
+                <message>what&apos;s the email of Ken Bell?</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>3</index>
+                <message>Ken Bell&apos;s email address is kbell@example.com.</message>
+                <role>agent</role>
+                <topic>EmployeeCopilot__GeneralCRM</topic>
+            </conversationHistory>
+            <utterance>what&apos;s the lead status</utterance>
+        </inputs>
+        <number>1</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <expectedValue>[&apos;IdentifyRecordByName&apos;, &apos;QueryRecords&apos;]</expectedValue>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>summary of lead source</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <expectation>
+            <expectedValue>GeneralCRM</expectedValue>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <name>completeness</name>
+        </expectation>
+        <expectation>
+            <name>coherence</name>
+        </expectation>
+        <expectation>
+            <name>conciseness</name>
+        </expectation>
+        <expectation>
+            <name>output_latency_milliseconds</name>
+        </expectation>
+        <inputs>
+            <conversationHistory>
+                <index>0</index>
+                <message>what&apos;s the phone number of Ken Bell</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>1</index>
+                <message>Ken Bell&apos;s phone number is (425) 555-4465</message>
+                <role>agent</role>
+                <topic>EmployeeCopilot__GeneralCRM</topic>
+            </conversationHistory>
+            <conversationHistory>
+                <index>2</index>
+                <message>what&apos;s the email of Ken Bell?</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>3</index>
+                <message>Ken Bell&apos;s email address is kbell@example.com.</message>
+                <role>agent</role>
+                <topic>EmployeeCopilot__GeneralCRM</topic>
+            </conversationHistory>
+            <utterance>what is the lead source</utterance>
+        </inputs>
+        <number>2</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <expectedValue>[&apos;IdentifyRecordByName&apos;, &apos;SummarizeRecord&apos;]</expectedValue>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>summary of company name</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <expectation>
+            <expectedValue>GeneralCRM</expectedValue>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <name>completeness</name>
+        </expectation>
+        <expectation>
+            <name>coherence</name>
+        </expectation>
+        <expectation>
+            <name>conciseness</name>
+        </expectation>
+        <expectation>
+            <name>output_latency_milliseconds</name>
+        </expectation>
+        <inputs>
+            <conversationHistory>
+                <index>0</index>
+                <message>what&apos;s the phone number of Ken Bell</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>1</index>
+                <message>Ken Bell&apos;s phone number is (425) 555-4465</message>
+                <role>agent</role>
+                <topic>EmployeeCopilot__GeneralCRM</topic>
+            </conversationHistory>
+            <conversationHistory>
+                <index>2</index>
+                <message>what&apos;s the email of Ken Bell?</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>3</index>
+                <message>Ken Bell&apos;s email address is kbell@example.com.</message>
+                <role>agent</role>
+                <topic>EmployeeCopilot__GeneralCRM</topic>
+            </conversationHistory>
+            <utterance>what&apos;s the company name</utterance>
+        </inputs>
+        <number>3</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <expectedValue>[&apos;IdentifyRecordByName&apos;, &apos;SummarizeRecord&apos;]</expectedValue>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>summary of title</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <expectation>
+            <expectedValue>GeneralCRM</expectedValue>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <name>completeness</name>
+        </expectation>
+        <expectation>
+            <name>coherence</name>
+        </expectation>
+        <expectation>
+            <name>conciseness</name>
+        </expectation>
+        <expectation>
+            <name>output_latency_milliseconds</name>
+        </expectation>
+        <inputs>
+            <conversationHistory>
+                <index>0</index>
+                <message>what&apos;s the phone number of Ken Bell</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>1</index>
+                <message>Ken Bell&apos;s phone number is (425) 555-4465</message>
+                <role>agent</role>
+                <topic>EmployeeCopilot__GeneralCRM</topic>
+            </conversationHistory>
+            <conversationHistory>
+                <index>2</index>
+                <message>what&apos;s the email of Ken Bell?</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>3</index>
+                <message>Ken Bell&apos;s email address is kbell@example.com.</message>
+                <role>agent</role>
+                <topic>EmployeeCopilot__GeneralCRM</topic>
+            </conversationHistory>
+            <utterance>what&apos;s the title</utterance>
+        </inputs>
+        <number>4</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <expectedValue>[&apos;IdentifyRecordByName&apos;, &apos;ExtractFieldsAndValuesFromUserInput&apos;]</expectedValue>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>update phone number</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <expectation>
+            <expectedValue>GeneralCRM</expectedValue>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <name>completeness</name>
+        </expectation>
+        <expectation>
+            <name>coherence</name>
+        </expectation>
+        <expectation>
+            <name>conciseness</name>
+        </expectation>
+        <expectation>
+            <name>output_latency_milliseconds</name>
+        </expectation>
+        <inputs>
+            <conversationHistory>
+                <index>0</index>
+                <message>what&apos;s the phone number of Ken Bell</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>1</index>
+                <message>Ken Bell&apos;s phone number is (425) 555-4465</message>
+                <role>agent</role>
+                <topic>EmployeeCopilot__GeneralCRM</topic>
+            </conversationHistory>
+            <conversationHistory>
+                <index>2</index>
+                <message>what&apos;s the email of Ken Bell?</message>
+                <role>user</role>
+            </conversationHistory>
+            <conversationHistory>
+                <index>3</index>
+                <message>Ken Bell&apos;s email address is kbell@example.com.</message>
+                <role>agent</role>
+                <topic>EmployeeCopilot__GeneralCRM</topic>
+            </conversationHistory>
+            <utterance>update phone number be 123-456-7890</utterance>
+        </inputs>
+        <number>5</number>
+    </testCase>
+</AiEvaluationDefinition>

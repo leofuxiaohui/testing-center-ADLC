@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AiEvaluationDefinition xmlns="http://soap.sforce.com/2006/04/metadata">
+    <name>test-Ran-33</name>
+    <subjectName>Agentforce_Service_Agent_Test</subjectName>
+    <subjectType>AGENT</subjectType>
+    <subjectVersion>v1</subjectVersion>
+    <testCase>
+        <expectation>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>Once you reach the 401k contribution limits, you cannot contribute more to your 401k for that year.</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <inputs>
+            <utterance>What happens if you reach the 401k contribution limits?</utterance>
+        </inputs>
+        <number>1</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>To initiate a 401k rollover, you need to contact your plan administrator and follow their specific process for rolling over your funds.</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <inputs>
+            <utterance>How can you initiate a 401k rollover?</utterance>
+        </inputs>
+        <number>2</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>New employees can enroll in a 401k plan on the Fidelity site after receiving their first paycheck, or they will be automatically enrolled after 30 days of employment.</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <inputs>
+            <utterance>When are new employees eligible to enroll in a 401k plan?</utterance>
+        </inputs>
+        <number>3</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>The company respects and takes protecting your privacy seriously.</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <inputs>
+            <utterance>How does the company handle privacy concerns?</utterance>
+        </inputs>
+        <number>4</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>You can find answers to common billing issues in the frequently asked questions section.</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <inputs>
+            <utterance>What should I do if I have questions about my billing?</utterance>
+        </inputs>
+        <number>5</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>New employees can enroll in the 401k plan on the Fidelity site at www.401k.com after receiving their first paycheck.</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <inputs>
+            <utterance>How can new employees enroll in the 401k plan?</utterance>
+        </inputs>
+        <number>6</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>The company has policies and procedures in place to ensure that your personal information remains secure.</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <inputs>
+            <utterance>How does the company ensure the security of my personal information?</utterance>
+        </inputs>
+        <number>7</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>Certified partners receive premium resources and access within the company.</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <inputs>
+            <utterance>What benefits do certified partners receive?</utterance>
+        </inputs>
+        <number>8</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>To adjust your 401k contribution amount, log into your Fidelity account at www.401K.com. If you encounter any issues, you can contact Fidelity at 1‐800‐835‐5097.</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <inputs>
+            <utterance>How can I adjust my 401k contribution amount?</utterance>
+        </inputs>
+        <number>9</number>
+    </testCase>
+    <testCase>
+        <expectation>
+            <name>topic_sequence_match</name>
+        </expectation>
+        <expectation>
+            <name>action_sequence_match</name>
+        </expectation>
+        <expectation>
+            <expectedValue>New employees can enroll in a 401k plan on the Fidelity site at www.401k.com after they receive their first paycheck.</expectedValue>
+            <name>bot_response_rating</name>
+        </expectation>
+        <inputs>
+            <utterance>When is a new employee eligible to enroll in a 401k plan?</utterance>
+        </inputs>
+        <number>10</number>
+    </testCase>
+</AiEvaluationDefinition>
