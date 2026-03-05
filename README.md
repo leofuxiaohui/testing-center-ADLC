@@ -1,6 +1,8 @@
 ﻿# project-Testing-Center-ADLC
 
-Salesforce Agentforce Testing Center analysis workspace for evaluating CSV test exports, triaging failures, and producing recommendation reports. This repository is a workflow/documentation and artifact workspace, not an application service.
+Salesforce Agentforce Testing Center analysis workspace for evaluating CSV test exports, triaging failures, and producing recommendation reports. This repository is a workflow/documentation and artifact workspace, not an application service. 
+
+This data in this repo only have mocked data (name, contact, etc.) from a Sandbox Demo Org (SDO). No real sensitive data. 
 
 ## What's In This Repo
 

@@ -5,8 +5,10 @@ description: Use when analyzing Salesforce Agentforce Testing Center CSV exports
 
 # Agentforce Testing Analysis
 
-> **Org:** storm-d3a7a31f2f733b &nbsp;|&nbsp; **Username:** storm.d3a7a31f2f733b@salesforce.com &nbsp;|&nbsp; **Org ID:** 00DWt000006GwkXMAS
-> **Agent:** Copilot for Salesforce &nbsp;|&nbsp; **API Name:** Copilot_for_Salesforce &nbsp;|&nbsp; **Bot ID:** 0XxWt0000007HTxKAM &nbsp;|&nbsp; **Planner ID:** 16jWt0000004iAXIAY &nbsp;|&nbsp; **Created by:** Ran Fu
+> **Org:** <YOUR_ORG_ALIAS> &nbsp;|&nbsp; **Username:** <YOUR_ORG_USERNAME> &nbsp;|&nbsp; **Org ID:** <YOUR_ORG_ID>
+> **Agent:** Copilot for Salesforce &nbsp;|&nbsp; **API Name:** Copilot_for_Salesforce &nbsp;|&nbsp; **Bot ID:** <BOT_ID> &nbsp;|&nbsp; **Planner ID:** <PLANNER_ID> &nbsp;|&nbsp; **Created by:** <ANALYST_NAME>
+
+> Disclaimer: This report only have mocked data (name, contact, etc.) from a Sandbox Demo Org (SDO). No real sensitive data. 
 
 ## Overview
 

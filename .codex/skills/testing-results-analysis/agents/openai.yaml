@@ -1,4 +1,0 @@
-interface:
-  display_name: "Testing Results Analysis"
-  short_description: "Analyze testing results and produce triage reports"
-  default_prompt: "Use this skill to analyze Agentforce testing results, triage FP/FN/TN causes, recommend fixes, and project pass-rate uplift with evidence."
